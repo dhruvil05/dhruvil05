@@ -79,20 +79,20 @@ Agent-to-agent communication library for Python, published on PyPI. Handles disc
 </td>
 <td width="50%" valign="top">
 
-**[22_LaravelCrud](https://github.com/dhruvil05/22_LaravelCrud)** 🏗️
-A Laravel CRUD implementation covering standard create-read-update-delete workflows.
+**[caretaker](https://github.com/dhruvil05/caretaker)** 🧠
+A universal memory layer for AI agents — built to give agents persistent, long-term context across sessions.
 
-`PHP` `Laravel`
+`Python`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[22_ForumSite](https://github.com/dhruvil05/22_ForumSite)** 💬
-A forum-style web application built with PHP.
+**[smart-study-buddy](https://github.com/dhruvil05/smart-study-buddy)** 📚
+An AI-powered study companion built to make studying easier (and more fun) with a multi-agent pipeline behind it.
 
-`PHP`
+`Python` `FastAPI`
 
 </td>
 <td width="50%" valign="top">
@@ -101,6 +101,24 @@ A forum-style web application built with PHP.
 Front-end clone of the Tesla website.
 
 `JavaScript` `React`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[22_LaravelCrud](https://github.com/dhruvil05/22_LaravelCrud)** 🏗️
+A Laravel CRUD implementation covering standard create-read-update-delete workflows.
+
+`PHP` `Laravel`
+
+</td>
+<td width="50%" valign="top">
+
+**[dhruvil05.github.io](https://github.com/dhruvil05/dhruvil05.github.io)** 🌐
+Personal portfolio site.
+
+`HTML`
 
 </td>
 </tr>
