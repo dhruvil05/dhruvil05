@@ -123,9 +123,10 @@ Front-end clone of the Tesla website.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dhruvil05&show_icons=true&theme=default&hide_border=true&hide_title=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvil05&layout=compact&theme=default&hide_border=true" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=dhruvil05&show_icons=true&theme=default&hide_border=true&hide_title=true" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhruvil05&layout=compact&theme=default&hide_border=true" height="165"/>
 
+</div>
 </div>
 
 <br>
