@@ -82,17 +82,17 @@ Agent-to-agent communication library for Python, published on PyPI. Handles disc
 **[caretaker](https://github.com/dhruvil05/caretaker)** 🧠
 A universal memory layer for AI agents — built to give agents persistent, long-term context across sessions.
 
-`Python`
+`Python` `AI`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[smart-study-buddy](https://github.com/dhruvil05/smart-study-buddy)** 📚
-An AI-powered study companion built to make studying easier (and more fun) with a multi-agent pipeline behind it.
+**[auto-factory](https://github.com/dhruvil05/auto-factory)** 📚
+An AI-powered GitHub issue-driven software factory for any kind of project, run by Claude Code or any other agent CLI (Codex, DeepSeek, …).
 
-`Python` `FastAPI`
+`Python` `AI`
 
 </td>
 <td width="50%" valign="top">
@@ -107,10 +107,10 @@ Front-end clone of the Tesla website.
 <tr>
 <td width="50%" valign="top">
 
-**[22_LaravelCrud](https://github.com/dhruvil05/22_LaravelCrud)** 🏗️
-A Laravel CRUD implementation covering standard create-read-update-delete workflows.
+**[deploy-tool](https://github.com/dhruvil05/deploy-tool)** 🏗️
+A small local web app that deploys the modified code files from local to staging/dev/test server, and from there to the prod server, over FTPS or SSH.
 
-`PHP` `Laravel`
+`PHP` `JS` `AI` `Discord` `Slack`
 
 </td>
 <td width="50%" valign="top">
